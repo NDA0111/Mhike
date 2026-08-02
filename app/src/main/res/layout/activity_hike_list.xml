@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp" android:background="@color/background">
+    <TextView style="@style/ScreenTitle" android:text="Saved Hikes" />
+    <TextView android:id="@+id/textEmptyHikes" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="24dp" android:gravity="center" android:text="No hikes saved yet." android:textColor="@color/text_secondary" />
+    <ListView android:id="@+id/listHikes" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+    <Button android:id="@+id/buttonListAddHike" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52dp" android:text="Add Hike" />
+    <Button android:id="@+id/buttonDeleteAll" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:minHeight="52dp" android:text="Delete All Hikes" />
+    <Button android:id="@+id/buttonBack" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:layout_marginBottom="16dp" android:minHeight="52dp" android:text="Back" />
+</LinearLayout>

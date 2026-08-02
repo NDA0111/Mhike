@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/background">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView style="@style/ScreenTitle" android:text="Hike Details" />
+        <TextView android:id="@+id/textHikeDetails" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="16dp" android:background="@color/surface" android:textColor="@color/text_primary" android:textSize="16sp" />
+        <Button android:id="@+id/buttonEditHike" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:minHeight="52dp" android:text="Edit Hike" />
+        <Button android:id="@+id/buttonObservations" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:minHeight="52dp" android:text="View Observations" />
+        <Button android:id="@+id/buttonDeleteHike" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:minHeight="52dp" android:text="Delete Hike" />
+        <Button android:id="@+id/buttonBack" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:layout_marginBottom="16dp" android:minHeight="52dp" android:text="Back" />
+    </LinearLayout>
+</ScrollView>
