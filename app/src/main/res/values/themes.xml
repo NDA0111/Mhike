@@ -1,7 +1,0 @@
-<resources>
-    <style name="Base.Theme.MHike" parent="Theme.Material3.DayNight.NoActionBar"><item name="colorPrimary">@color/primary</item><item name="colorPrimaryDark">@color/primary_dark</item><item name="colorSecondary">@color/secondary</item><item name="android:colorAccent">@color/secondary</item><item name="android:navigationBarColor">@color/primary_dark</item></style>
-    <style name="Theme.MHike" parent="Base.Theme.MHike" />
-    <style name="ScreenTitle"><item name="android:layout_width">match_parent</item><item name="android:layout_height">wrap_content</item><item name="android:layout_marginBottom">16dp</item><item name="android:textColor">@color/primary</item><item name="android:textSize">28sp</item><item name="android:textStyle">bold</item></style>
-    <style name="FormLabel"><item name="android:layout_width">match_parent</item><item name="android:layout_height">wrap_content</item><item name="android:layout_marginTop">12dp</item><item name="android:textColor">@color/text_primary</item><item name="android:textStyle">bold</item></style>
-    <style name="FormInput"><item name="android:layout_width">match_parent</item><item name="android:layout_height">wrap_content</item><item name="android:layout_marginTop">10dp</item><item name="android:minHeight">52dp</item><item name="android:paddingStart">12dp</item><item name="android:paddingEnd">12dp</item><item name="android:textColor">@color/text_primary</item><item name="android:textColorHint">@color/text_secondary</item></style>
-</resources>
